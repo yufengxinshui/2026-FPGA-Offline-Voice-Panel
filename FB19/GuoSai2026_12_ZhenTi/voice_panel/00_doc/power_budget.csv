@@ -1,0 +1,19 @@
+module,rail_voltage,typical_current,max_current,startup_or_stall_current,logic_voltage,supply_source,supply_limit,margin,connector,source_page,note
+FPGA_VCCINT,1.0V,TBD_M2,TBD_M2,TBD_M2,NA,EA3059_CH1,2A_per_ch,待实测,J2无,规格书p.10-11；EA3059手册p.1,逻辑规模小；M1综合后按report_power估算
+FPGA_VCCBRAM,1.0V,TBD_M2,TBD_M2,TBD_M2,NA,EA3059_CH1或同1.0V,2A_per_ch,待实测,J2无,规格书p.10-11,与VCCINT同电压
+FPGA_VCCAUX,1.8V,TBD_M2,TBD_M2,TBD_M2,NA,EA3059,2A_per_ch,待实测,J2无,规格书p.10-11,
+DDR3_VCCO35,1.5V,0,0,0,NA,EA3059,2A_per_ch,—,不使用,原理图p.7,本项目不启用DDR3
+板载3.3V总负载,3.3V,TBD_M2,TBD_M2,TBD_M2,3.3V,EA3059_3V3,2A_per_ch,待实测,—,规格书p.7；原理图p.10,出厂测试整板114-180mA@12V可作上限参考
+BANK15_16_VCCIO,3.3V,TBD_M2,TBD_M2,TBD_M2,3.3V,SPX3819M5-3.3,500mA,待实测,—,原理图p.7；SPX3819手册p.1,仅IO供电；J2的+3.3V来自板上+3.3V网络而非该LDO（待通断复核）
+LED0-3,3.3V,12.8mA,12.8mA,12.8mA,3.3V,板上+3.3V,见上,—,板载,规格书p.12-13；原理图p.2,单灯约3.2mA=(3.3-Vf)/470；4灯全亮12.8mA
+有源蜂鸣器,3.3V,TBD_M2,TBD_M2,TBD_M2,3.3V,板上+3.3V,见上,—,板载,规格书p.13；原理图p.2,声压/电流需实物实测（U05）
+EEPROM_AT24C64,3.3V,1mA,3mA,3mA,3.3V,板上+3.3V,见上,充足,板载,AT24C64手册p.4,数据为5V条件下的最大读/写电流；3.3V通常更低
+RTC_PCF8563,3.3V,0.25uA,10uA,10uA,3.3V,板上+3.3V或纽扣电池,见上,充足,板载,PCF8563手册p.1,0.25uA为备用电流典型值；工作电流见手册
+4x4矩阵键盘,3.3V,<1mA,<1mA,<1mA,3.3V,FPGA内部上拉,1A(LDO),充足,H1/H5,薄膜键盘,仅扫描电流；列线使用内部上拉（XDC PULLTYPE）
+OLED_SSD1309,3.3V,20mA,30mA,30mA,3.3V,扩展板TLV75733,1A,充足,H6,OLED手册,1.54寸128x64；H6 1=GND、2=3.3V与模块一致
+LD3320_语音,5V,60mA,100mA,100mA,3.3V,扩展板5V,1A,充足,H11,模块原理图,板载RT9193-33与晶振；IO 3.3V
+TB6612+130电机,5V,0.4A,0.6A,1.5~2A(堵转),3.3V PWM/AIN,扩展板5V,1A,按实测,H8,TB6612/130电机,130电机1-6V/0.35-0.4A；加1A保险与100ms软启动
+继电器_5V光耦,5V,40mA,70mA,70mA,3.3V触发,扩展板5V(H7),1A,充足,H7/H9,模块规格,插座已隔离暂不测；恢复时再实测3.3V触发与默认断开
+TLV75733_LDO,5V→3.3V,0.2A,0.2A,0.2A,3.3V,扩展板5V,1A,充足,H7,TLV75733手册,OLED/LD3320/TB6612 VCC
+开发板5V电池,5V,0.5A,0.6A,0.6A,NA,5V电池A,1A+,充足,开发板5V扩展口,电池规格,独立供电；不接DC6-16V口；与扩展板共地
+扩展板5V电池,5V,0.65A,0.8A,1.0A,NA,5V电池B,1A+,按实测,DC2,电池规格,独立供电；与开发板共地；H7不接开发板5V

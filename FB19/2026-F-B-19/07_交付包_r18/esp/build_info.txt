@@ -1,0 +1,5 @@
+Version: r17.15 (frozen)
+Build: ESP-IDF v5.5.1, 2026-12-15 10:20
+Source: 08_esp32_src/main (k_th_short=0.15, k_th_num=0.35, k_th_num34=0.010, k_th_act=0.010)
+App size: 789232 bytes (0xC0AB0)
+Note: 词表由 FPGA 下发 (28 条, CRC 0xDB54); 0x12=确认执行(que ren zhi xing), 0x13=取消操作(qu xiao cao zuo)

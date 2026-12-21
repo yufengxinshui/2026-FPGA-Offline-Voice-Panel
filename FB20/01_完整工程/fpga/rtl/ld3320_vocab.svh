@@ -1,0 +1,58 @@
+// 由 tools/export_voice_vocab.py 根据 tools/voice_vocab.csv 自动生成。
+localparam integer WORD_BYTES = 32;
+localparam integer LAST_WORD = 50;
+function automatic [8*WORD_BYTES + 7:0] vocabulary_entry(input [5:0] index);
+    case (index)
+        6'd1: vocabulary_entry = {8'd1, "xiao zhi", 192'd0};
+        6'd2: vocabulary_entry = {8'd2, "kai deng", 192'd0};
+        6'd3: vocabulary_entry = {8'd3, "guan deng", 184'd0};
+        6'd4: vocabulary_entry = {8'd4, "deng liang yi dian", 112'd0};
+        6'd5: vocabulary_entry = {8'd5, "deng an yi dian", 136'd0};
+        6'd6: vocabulary_entry = {8'd6, "feng shan kai", 152'd0};
+        6'd7: vocabulary_entry = {8'd7, "feng shan guan", 144'd0};
+        6'd8: vocabulary_entry = {8'd8, "feng shan kuai yi dian", 80'd0};
+        6'd9: vocabulary_entry = {8'd9, "feng shan man yi dian", 88'd0};
+        6'd10: vocabulary_entry = {8'd10, "cha zuo kai", 168'd0};
+        6'd11: vocabulary_entry = {8'd11, "cha zuo guan", 160'd0};
+        6'd12: vocabulary_entry = {8'd12, "shui mian mo shi", 128'd0};
+        6'd13: vocabulary_entry = {8'd13, "pu tong mo shi", 144'd0};
+        6'd14: vocabulary_entry = {8'd14, "li jia mo shi", 152'd0};
+        6'd15: vocabulary_entry = {8'd15, "quan guan", 184'd0};
+        6'd16: vocabulary_entry = {8'd16, "qu xiao", 200'd0};
+        6'd17: vocabulary_entry = {8'd21, "quan kai", 192'd0};
+        6'd18: vocabulary_entry = {8'd22, "que ren", 200'd0};
+        6'd19: vocabulary_entry = {8'd23, "yi hao", 208'd0};
+        6'd20: vocabulary_entry = {8'd24, "er hao", 208'd0};
+        6'd21: vocabulary_entry = {8'd25, "san hao", 200'd0};
+        6'd22: vocabulary_entry = {8'd26, "deng dang wei", 152'd0};
+        6'd23: vocabulary_entry = {8'd27, "feng shan dang wei", 112'd0};
+        6'd24: vocabulary_entry = {8'd28, "deng yi dang", 160'd0};
+        6'd25: vocabulary_entry = {8'd29, "deng er dang", 160'd0};
+        6'd26: vocabulary_entry = {8'd30, "deng san dang", 152'd0};
+        6'd27: vocabulary_entry = {8'd31, "feng shan yi dang", 120'd0};
+        6'd28: vocabulary_entry = {8'd32, "feng shan er dang", 120'd0};
+        6'd29: vocabulary_entry = {8'd33, "feng shan san dang", 112'd0};
+        6'd30: vocabulary_entry = {8'd2, "da kai deng", 168'd0};
+        6'd31: vocabulary_entry = {8'd3, "guan bi deng", 160'd0};
+        6'd32: vocabulary_entry = {8'd6, "da kai feng shan", 128'd0};
+        6'd33: vocabulary_entry = {8'd7, "guan bi feng shan", 120'd0};
+        6'd34: vocabulary_entry = {8'd10, "da kai cha zuo", 144'd0};
+        6'd35: vocabulary_entry = {8'd11, "guan bi cha zuo", 136'd0};
+        6'd36: vocabulary_entry = {8'd4, "tiao liang deng", 136'd0};
+        6'd37: vocabulary_entry = {8'd5, "tiao an deng", 160'd0};
+        6'd38: vocabulary_entry = {8'd8, "feng shan jia su", 128'd0};
+        6'd39: vocabulary_entry = {8'd9, "feng shan jian su", 120'd0};
+        6'd40: vocabulary_entry = {8'd21, "quan bu da kai", 144'd0};
+        6'd41: vocabulary_entry = {8'd15, "quan bu guan bi", 136'd0};
+        6'd42: vocabulary_entry = {8'd26, "she zhi deng dang wei", 88'd0};
+        6'd43: vocabulary_entry = {8'd27, "she zhi feng shan dang wei", 48'd0};
+        6'd44: vocabulary_entry = {8'd28, "deng she wei yi dang", 96'd0};
+        6'd45: vocabulary_entry = {8'd29, "deng she wei er dang", 96'd0};
+        6'd46: vocabulary_entry = {8'd30, "deng she wei san dang", 88'd0};
+        6'd47: vocabulary_entry = {8'd31, "feng shan she wei yi dang", 56'd0};
+        6'd48: vocabulary_entry = {8'd32, "feng shan she wei er dang", 56'd0};
+        6'd49: vocabulary_entry = {8'd33, "feng shan she wei san dang", 48'd0};
+        6'd50: vocabulary_entry = {8'd255, "jin tian tian qi hen hao", 64'd0};
+        default: vocabulary_entry = 0;
+    endcase
+endfunction

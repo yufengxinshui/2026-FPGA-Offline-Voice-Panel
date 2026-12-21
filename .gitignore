@@ -1,0 +1,57 @@
+# ===== 排除：FB19 历史交付版本（仅保留最新冻结版 r18.6）=====
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/R14.1/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r16/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.1/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.2/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.3/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.4/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.5/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.7/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.8/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.9/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.10/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.11/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.12/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.13_test/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.14_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.15_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.16_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.17_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r17.18_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r18_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r18.1_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r18.2_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r18.3_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r18.4_frozen/
+FB19/GuoSai2026_12_ZhenTi/voice_panel/07_delivery/r18.5_frozen/
+
+# ===== 排除：FB19 过程证据目录（含 112 MB 截图与全部构建日志）=====
+FB19/GuoSai2026_12_ZhenTi/voice_panel/06_evidence/
+
+# ===== 通用：日志与临时产物 =====
+*.log
+*.jou
+*.pb
+*.tmp
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ===== 通用：工具与 IDE 缓存 =====
+.vscode/
+.idea/
+.workbuddy/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.Xil/
+.xsim.dir/
+xsim.dir/
+
+# ===== 通用：本地配置与凭据 =====
+.env
+*.key
+config.local.json

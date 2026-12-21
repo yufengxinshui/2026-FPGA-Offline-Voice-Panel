@@ -1,0 +1,15 @@
+# ===== 媒体与文档：直接入库（未使用 Git LFS）=====
+# 说明：本账号 Git LFS 配额已用尽，改为压缩后普通 Git 入库。
+# 视频与 PPT 已压缩到 GitHub 单文件 100 MB 限制以内。
+*.mp4   binary
+*.pptx  binary
+*.pdf   binary
+*.docx  binary
+
+# ===== 二进制产物：禁用行尾转换 =====
+*.bit   binary
+*.mcs   binary
+*.bin   binary
+*.ltx   binary
+*.hex   binary
+*.mem   binary

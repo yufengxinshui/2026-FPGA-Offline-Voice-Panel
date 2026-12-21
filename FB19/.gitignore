@@ -1,0 +1,59 @@
+# ===== 第三方资料 / 大体积素材（不入库）=====
+【新资料-Vivado_2020.2-已完结】达芬奇FPGA开发板资料盘（A盘）/
+hardware/
+1杂物间_AI不需要阅读/
+_smoke_test/
+.screenshots/
+.Xil/
+.arts/
+.security/
+.workbuddy/
+output/
+voice_interact_system/
+GuoSai2026_12_ZhenTi/_tmp_sch/
+GuoSai2026_12_ZhenTi/小队独立创新点设计/
+
+# ===== Vivado 工程与构建产物 =====
+GuoSai2026_12_ZhenTi/voice_panel/04_prj/
+GuoSai2026_12_ZhenTi/voice_panel/05_out/
+GuoSai2026_12_ZhenTi/voice_panel/xsim.dir/
+GuoSai2026_12_ZhenTi/voice_panel/.Xil/
+GuoSai2026_12_ZhenTi/project_1/
+GuoSai2026_12_ZhenTi/_render/
+*.jou
+*.pb
+webtalk_*.xml
+webtalk_*.html
+usage_statistics_webtalk.*
+vivado.log
+vivado_*.backup.log
+webtalk.log
+webtalk_*.backup.log
+.xsim.dir/
+xsim.dir/
+
+# ===== IP 生成产物（仅保留 .xci）=====
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/hdl/
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/synth/
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*/
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*.dcp
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*.xdc
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*_sim_netlist.v
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*_sim_netlist.vhdl
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*_stub.v
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*_stub.vhdl
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*.vho
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*.veo
+GuoSai2026_12_ZhenTi/voice_panel/01_rtl/ip/*/*.xml
+GuoSai2026_12_ZhenTi/voice_panel/xvlog.log
+
+# ===== Release 资产（上传 GitHub Release，不入库）=====
+GuoSai2026_12_ZhenTi/voice_panel/07_delivery/*.zip
+
+# ===== IDE / 工具缓存 =====
+.codeartsdoer/
+
+# ===== 系统/编辑器 =====
+Thumbs.db
+desktop.ini
+.DS_Store

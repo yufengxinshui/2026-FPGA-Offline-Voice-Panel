@@ -1,0 +1,5 @@
+Version: r18.6 (frozen)
+Build: ESP-IDF v5.5.1, 2026-12-16 (沿用 r18.4 固件，未重新构建)
+Source: 08_esp32_src/main (降噪指令模式后置增益 1.1x；唤醒等待态 1.2x；WP5_UNREC_MIN_GAP_MS 800ms；0x14+2 变体)
+App size: 790736 bytes (0xC10D0)
+Note: 词表由 FPGA 下发 (28 条, CRC 0xDB54); 0x12=确认执行(que ren zhi xing), 0x13=取消操作(que xiao cao zuo)

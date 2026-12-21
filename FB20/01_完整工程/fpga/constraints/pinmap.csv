@@ -1,0 +1,37 @@
+signal,direction,pin,position,iostandard,pullup,drive,slew,note
+clk,input,V4,ONBOARD_CLK,LVCMOS33,,,,50 MHz oscillator
+sys_rst_n,input,U7,ONBOARD_RESET,LVCMOS33,,,,Reset button
+key0_n,input,W9,ONBOARD_KEY0,LVCMOS33,,,,User KEY0
+iic_scl,inout,W22,ONBOARD_EEPROM_SCL,LVCMOS33,,,,AT24C64 SCL
+iic_sda,inout,AA20,ONBOARD_EEPROM_SDA,LVCMOS33,,,,AT24C64 SDA
+debug_uart_tx,output,W21,ONBOARD_UART_TX,LVCMOS33,,8,SLOW,Board UART TX
+ld_cs_n,output,H20,J5-5,LVCMOS33,,8,SLOW,LD3320 chip select
+ld_sck,output,G20,J5-6,LVCMOS33,,8,SLOW,LD3320 SPI clock
+ld_sdi,output,M21,J5-7,LVCMOS33,,8,SLOW,LD3320 chip input
+ld_sdo,input,L21,J5-8,LVCMOS33,,,,LD3320 chip output
+ld_rst_n,output,N22,J5-9,LVCMOS33,,8,SLOW,LD3320 reset
+ld_irq_n,input,M22,J5-10,LVCMOS33,AUTO,,,LD3320 result interrupt
+lcd_cs,output,N20,J5-11,LVCMOS33,,8,SLOW,SSD1309 CS active low or ST7920 select
+lcd_sck,output,M20,J5-12,LVCMOS33,,8,SLOW,SSD1309 CLK or ST7920 clock
+lcd_sid,output,L19,J5-13,LVCMOS33,,8,SLOW,SSD1309 DIN or ST7920 data
+lcd_rst_n,output,L20,J5-14,LVCMOS33,,8,SLOW,Display RES active low
+rtc_scl,inout,J22,J5-15,LVCMOS33,,,,External RTC dedicated bus SCL
+rtc_sda,inout,H22,J5-16,LVCMOS33,,,,External RTC dedicated bus SDA
+oled_dc,output,J20,J5-17,LVCMOS33,,8,SLOW,SSD1309 DC
+keypad_row[0],output,F13,J6-5,LVCMOS33,,8,SLOW,"Selected row driven, other rows high Z"
+keypad_col_n[0],input,F16,J6-9,LVCMOS33,AUTO,,,Matrix column
+keypad_row[1],output,F14,J6-6,LVCMOS33,,8,SLOW,"Selected row driven, other rows high Z"
+keypad_col_n[1],input,E17,J6-10,LVCMOS33,AUTO,,,Matrix column
+keypad_row[2],output,E13,J6-7,LVCMOS33,,8,SLOW,"Selected row driven, other rows high Z"
+keypad_col_n[2],input,C13,J6-11,LVCMOS33,AUTO,,,Matrix column
+keypad_row[3],output,E14,J6-8,LVCMOS33,,8,SLOW,"Selected row driven, other rows high Z"
+keypad_col_n[3],input,B13,J6-12,LVCMOS33,AUTO,,,Matrix column
+light_pwm,output,E16,J6-13,LVCMOS33,,8,SLOW,
+fan_pwm,output,D16,J6-14,LVCMOS33,,8,SLOW,
+relay_enable,output,A13,J6-15,LVCMOS33,,8,SLOW,
+buzzer_enable,output,A14,J6-16,LVCMOS33,,8,SLOW,
+fan_tach,input,D14,J6-17,LVCMOS33,TRUE,,,Optional tachometer
+fan_aux,output,D15,J6-18,LVCMOS33,,8,SLOW,Optional direction or IN2
+fan_stby,output,A15,J6-19,LVCMOS33,,8,SLOW,Optional motor driver enable
+driver_stby,output,A16,J6-20,LVCMOS33,,8,SLOW,Shared TB6612 STBY with external 1k pulldown
+web_tx,output,J21,J5-18,LVCMOS33,,8,SLOW,ESP32 UART RX GPIO16

@@ -1,0 +1,55 @@
+Build ID: B20261218_232234
+Date: 2026-12-18 23:26:46
+Vivado: 2020.2
+Top: top
+Part: xc7a35tfgg484-2
+WNS(ns): 6.035378
+WHS(ns): 0.055958
+Synth: synth_design Complete!
+Impl: write_bitstream Complete!
+--- Source MD5 ---
+MD5  399986fcc2b612f7e638bbeac26e355a  beep_ctrl.v
+MD5  75133f39b478ea17b2dd5359fde8a506  bus_arbiter.v
+MD5  a211cde61d3f2cb89e9a2bb3ca287301  cmd_arbiter.v
+MD5  cf275415269704258576e55f3184f296  dbg_key_filter.v
+MD5  1ba9a05c7f0fcdf87b13b56a44fa8840  eeprom_store.v
+MD5  051c1bcdc2636a472dd16c028eaeb807  esp32_voice_ctrl.v
+MD5  70a99f14c309e82f89fc9d0769ca30cf  esp_word_rom.v
+MD5  b405f0dbffebba24043ac1c828f79477  fan_ctrl.v
+MD5  e0d5c86c7f4289fae4a98e65bc2e2e71  font_rom_10x10.v
+MD5  caa95247bc7c909876ccf105bc5515ee  font_rom_12x12.v
+MD5  81a6709eb8cc581a3b3b506bb7f02d9f  font_rom_16x16.v
+MD5  d53b68a760f44a3e902f5fb28bd26a95  font_rom_20x20.v
+MD5  e87ea95d18375f23b2f6d47965b75a9a  font_rom_32x32.v
+MD5  15928ca2e345724be8f1ebb3012145a5  font_rom_5x7.v
+MD5  850ce9f752505ecc858c1370058aaa2f  framebuffer_128x64.v
+MD5  abdf8df6aa9f2ac2a0225df3a5438256  gfx_engine.v
+MD5  46b15e95a7a9b3e3c0ab7f4098f558b8  gfx_list.v
+MD5  72c2574b50814e989fb8f1a63e177d22  gfx_test_scene.v
+MD5  a58f63ffbb665b99ef49167e474c2f7c  i2c_master.v
+MD5  ed83d08162e9445dc783c6e54f1e64ec  key_matrix_scan.v
+MD5  f713091db6d51038b9277384beb80225  ld3320_ctrl.v
+MD5  9577a285b331b9d2b14a355917d4ebf8  ld3320_spi.v
+MD5  d43051b170a84181b40b344e52a087bb  led_lamp_ctrl.v
+MD5  dd3ce9694acb82eb1cbd3885788c846b  led_pwm.v
+MD5  f2cad85f250746112bda10d3b532e983  light_level_ctrl.v
+MD5  eaeec3de38928fac6ec394e3f2e6142d  oled_ssd1309_spi.v
+MD5  9209f30cba7b664318acd5aaa49cfc99  pcf8563_rtc.v
+MD5  b450ccf8a344a0ad0939ffdc4bcff039  rtc_config_ctrl.v
+MD5  3fde0449ef2d52bc0084cf57c995fb5d  rtc_scheduler.v
+MD5  30590733f3263c035599caeeb463550a  scene_sequencer.v
+MD5  72152c2ee5b566d41f738930dd44d694  socket_ctrl.v
+MD5  2d3fa96fdefc48cd50d7ad154939fd82  system_core.v
+MD5  bec0cbdc5526fa9dbbdba8c60781a3c1  text_renderer_128x64.v
+MD5  da9be0893b1250a3cc524d6cc29a33e4  tick_gen.v
+MD5  ebbc9b4e042e6d83cfce5e0125d477fd  top.v
+MD5  66ac032543c37cd60a8148097bc462b9  uart_rx.v
+MD5  3ab5f349a81de97861dbe79eda77341a  uart_time_sync.v
+MD5  e0ef9e0e0c23eb8fc1e457a25925d6f5  uart_tx.v
+MD5  8b76abe0207120280d87fc7f99ec9cca  ui_ctrl.v
+MD5  24252f601c1e1b8300adf6aa8fb489c1  ui_font_test.v
+MD5  0a6a5434a2a808b0201386ba8d45c4f2  ui_message_screen.v
+MD5  4aabbadff885c119ce33689da8b03e5b  ui_status_screen.v
+MD5  75d8043740ed3444017a5099bfc44d0a  vio_time_sync.v
+MD5  b27691854a622d9b18972ae8a13b5428  voice_frame_rx.v
+MD5  4d1d82dda294adb30f76442a584541bf  top.xdc

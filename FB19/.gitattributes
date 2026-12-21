@@ -1,0 +1,3 @@
+# 发布包禁用行尾转换，保证 SHA256SUMS 跨机一致
+GuoSai2026_12_ZhenTi/voice_panel/07_delivery/** -text
+*.bit binary
